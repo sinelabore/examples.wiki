@@ -6,6 +6,7 @@ It is necessary to install both the Sinelabore_RT_ and a state machine modelling
 
 # Generating Code
 The Code Generator is a command line tool and can be fully controlled by a number of command line parameters and a configuration file. The code generator can be invoked as follows
+
 `%java -cp "path/to/codegen/jar/file/*" codegen.Main`
 `sinelaboreRT codegen version xxx`
 `Usage: java -cp "PATH-TO-JAR/*" codegen.Main [-xls] \\`
